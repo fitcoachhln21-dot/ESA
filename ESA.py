@@ -9,3 +9,4 @@ else
 print("the employee attenadance is less  then 75%")
 
 print("the employee below 75% not gets bonus")
+  print("the empolyee salary credited")
