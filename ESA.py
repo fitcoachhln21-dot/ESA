@@ -1,9 +1,10 @@
 employee name=int(input("Empolyee name"))
 Total working days=int(input("total working days"))
 working days=int(input("no of working days"))
+salary = int(input("salary is"))
 def attendance = (working days/Total working days)*100
 if (attendance >= 75):
-print("empolyee attendance more then 75%)
+bonus= salary + 15%
 else
-print("the employee attenadance is less  then 75%)
-      
+print("the employee attenadance is less  then 75%")
+
